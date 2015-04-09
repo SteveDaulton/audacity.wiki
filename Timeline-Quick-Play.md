@@ -7,3 +7,7 @@ Fixed. Revision 13797.
 *  Bug 385 - Quick play intuitiveness and safety.
 Much of this problem is due to poor discoverability and lack of visual feedback to the user. In my opinion it is partially addressed by the fix to bug 802 but this branch aims to improve this aspect further.
 * Bug 704 - Timeline arrowheads to create play region at cursor prevent click play and don't play on releasing drag.
+*  Bug 746 - COMMAND + click (or drag) to Play Cut Preview does not function.  
+_**I'm not on Mac, so patches / suggestions for how to fix this are most welcome.**_
+*  Bug 836 - Ctrl+click in the empty gray space can now invoke a Quick-Play
+_**This is a Windows 7 bug (I'm not on Windows), so patches / suggestions for how to fix this are most welcome.**_
