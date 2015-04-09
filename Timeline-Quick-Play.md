@@ -21,4 +21,11 @@ Add (helpful) Tooltips when mouse is over the timeline
 
 ### Enhancements for creating loops.
 Currently this is one (popular) aspect of audio editing that Audacity provides little assistance with. We now have the "CTRL+[" and "CTRL+]" shortcuts which are a big help when matching the start and end of the selection, but in other respects Audacity's behaviour tends to be quite irritating when attempting to create "seamless" loops.
+
 #### Examples of poor behaviour:
+* Loop play always starts playback from the start of the looped section. While this is OK for short loops, it is very cumbersome when testing a loop that is, say, over a minute duration.
+* The looped selection cannot be adjusted without stopping playback.
+* Loop play from "Quick Play" always loops the entire project. There is no "Quick Loop Play" from the Timeline.
+* When zoomed in on the end of a selection to adjust the end of the loop, playback will, by default, scroll the window, so losing the view position. To turn this behaviour on / off requires changing preferences  
+"**Edit > Preferences > Tracks > Update display while playing**"  
+This is very disruptive to a smooth workflow.
