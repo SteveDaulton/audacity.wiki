@@ -29,3 +29,8 @@ Currently this is one (popular) aspect of audio editing that Audacity provides l
 * When zoomed in on the end of a selection to adjust the end of the loop, playback will, by default, scroll the window, so losing the view position. To turn this behaviour on / off requires changing preferences  
 "**Edit > Preferences > Tracks > Update display while playing**"  
 This is very disruptive to a smooth workflow.
+
+## Video Demonstration.
+A video demonstrating some of the new Timeline Quick Play behaviour and features can be seen here:
+https://www.youtube.com/watch?v=kbILpkHAfaQ&feature=youtu.be  
+Note that this is an early version and further refinements have been made since the video was posted.
