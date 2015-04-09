@@ -18,3 +18,7 @@ Add (helpful) Tooltips when mouse is over the timeline
 ** Currently it is difficult to click in precisely the right place on the timeline because of the distance between the mouse pointer and the audio waveform. This will be improved by drawing a vertical line down from the timeline across the tracks.
 ** Add "snapping to clips and labels".
 * Enhancements for creating loops (see below)
+
+### Enhancements for creating loops.
+Currently this is one (popular) aspect of audio editing that Audacity provides little assistance with. We now have the "CTRL+[" and "CTRL+]" shortcuts which are a big help when matching the start and end of the selection, but in other respects Audacity's behaviour tends to be quite irritating when attempting to create "seamless" loops.
+#### Examples of poor behaviour:
