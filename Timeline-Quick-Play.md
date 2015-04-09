@@ -34,3 +34,6 @@ This is very disruptive to a smooth workflow.
 A video demonstrating some of the new Timeline Quick Play behaviour and features can be seen here:
 https://www.youtube.com/watch?v=kbILpkHAfaQ&feature=youtu.be  
 Note that this is an early version and further refinements have been made since the video was posted.
+
+## Right Click menu.
+![Right Click Timeline menu](https://lh3.googleusercontent.com/-v1MiFDY-Is4/VSaYj2khUrI/AAAAAAAAAxI/JyZV1_WMlBY/w232-h149-no/right-click-menu.png)
