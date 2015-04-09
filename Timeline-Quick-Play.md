@@ -42,16 +42,16 @@ Right click on the Timeline gives access to options that are convenient when usi
 
 ![Right Click Timeline menu](https://lh3.googleusercontent.com/-v1MiFDY-Is4/VSaYj2khUrI/AAAAAAAAAxI/JyZV1_WMlBY/w232-h149-no/right-click-menu.png)
 
-### Enable dragging selection
+#### Enable dragging selection
 When disabled (default), left click and drag on the end of the play region adjusts the play region only. The current selection is unaffected.  
 When enabled, left click and drag on the end of the play region adjusts both the play region and the selection together.  
 This feature is particularly useful when finding the right place for a seamless loop.
 
-### Disable Timeline Tooltips
+#### Disable Timeline Tooltips
 While the (new) Timeline tooltips are useful for indicating whether Timeline Quick Play is available (Timeline Quick Play is disabled during recording for safety reasons), and makes Timeline Quick Play more discoverable, for experienced users the tooltips can get in the way. This option allows the user to turn off the Timeline tooltips when not needed. These tooltips are enabled by default.
 
-### Do not scroll while playing
+#### Do not scroll while playing
 This option is primarily aimed at users that are making loops, and addresses the inconvenience of this option previously only being available in _"Edit > Preferences > Tracks > Update display while playing"_
 
-### Lock Play Region
+#### Lock Play Region
 The concepts of "locking the play region" and "quick play" conflict (hence bug 912). The default behaviour provides a workable compromise in most situations, but in some situations it is necessary to be able to turn the play region lock on or off. In particular, the idea of dragging the selection along with the play region makes no logical sense when the play region is locked. "Play Region > Lock" and "Enable dragging selection" are therefore mutually exclusive.
