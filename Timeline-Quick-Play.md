@@ -34,7 +34,7 @@ This is very disruptive to a smooth workflow.
 
 ## Video Demonstration.
 A video demonstrating some of the new Timeline Quick Play behaviour and features can be seen here:
-https://www.youtube.com/watch?v=kbILpkHAfaQ&feature=youtu.be  
+https://www.youtube.com/watch?v=kbILpkHAfaQ  
 Note that this is an early version and further refinements have been made since the video was posted.
 
 ## Right Click menu.
