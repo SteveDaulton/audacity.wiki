@@ -95,5 +95,6 @@ Assuming that the Audacity project includes audio that can be looped seamlessly 
 5. If necessary, zoom in on the start / end positions to make adjustments to the play region and selection.
 * Note that if zooming in causes the selected region to extend beyond the visible track area, Audacity will, by default, cause the waveform to scroll. The scrolling behaviour can be disabled from the right click context menu.
 6. While zoomed in, use **Ctrl + [** and **Ctrl + ]** to view the start / end of the selection.
-7. If a long selection is being looped, playback may be stopped at any time by pressing the spacebar, then Quick Loop Playback may be restarted from a short way before the end of the selection with **Shift + Click** on the Timeline.  
+7. If a long selection is being looped, playback may be stopped at any time by pressing the spacebar, then Quick Loop Playback may be restarted from a short way before the end of the selection with **Shift + Click** on the Timeline.
+
 When the selection loops seamlessly, playback may be stopped (spacebar or Stop button) and the selection exported or trimmed as required (**CTRL + T** to trim to the selection).
