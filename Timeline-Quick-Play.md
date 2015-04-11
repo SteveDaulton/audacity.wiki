@@ -88,6 +88,7 @@ It is assumed that if the play region is locked that the user wants the play reg
 
 ## The "killer" application - Creating a seamless loop:
 Assuming that the Audacity project includes audio that can be looped seamlessly (some audio, such as a "Chirp" cannot be looped seamlessly);  
+
 1. Make an approximate selection of the audio to be looped.  
 2. Select "Enable dragging selection" in the right click context menu.  
 3. Shift + Left Click within the selection to loop play the selection.  
