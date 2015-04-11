@@ -82,4 +82,6 @@ To revert to the default behaviour, select "_**Disable dragging selection**_" in
 Note that dragging the selection cannot be enabled if the play region is locked.
 
 ### Locked Play Region:
-Audacity allows the play region to be locked (see [here in the manual.](http://manual.audacityteam.org/o/man/edit_menu.html#play_region))
+Audacity allows the play region to be locked (see [here in the manual.](http://manual.audacityteam.org/o/man/edit_menu.html#play_region)). While a play region is locked, Timeline Quick Play will temporarily override the lock allowing Quick Play to be used and will immediately restore the lock when the left mouse button is released. 
+
+It is assumed that if the play region is locked that the user wants the play region to be locked, therefore Timeline Quick Play only acts in its "temporary" mode and selection dragging is disabled. To enable dragging the selection, the play region may be conveniently unlocked via the right-click menu.
