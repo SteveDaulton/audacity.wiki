@@ -79,3 +79,7 @@ By default, the selection (if one exists) is not affected. This default behaviou
 
 To revert to the default behaviour, select "_**Disable dragging selection**_" in the right-click menu.
 
+Note that dragging the selection cannot be enabled if the play region is locked.
+
+### Locked Play Region:
+Audacity allows the play region to be locked (see [here in the manual.](http://manual.audacityteam.org/o/man/edit_menu.html#play_region))
