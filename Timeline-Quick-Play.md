@@ -85,3 +85,15 @@ Note that dragging the selection cannot be enabled if the play region is locked.
 Audacity allows the play region to be locked (see [here in the manual.](http://manual.audacityteam.org/o/man/edit_menu.html#play_region)). While a play region is locked, Timeline Quick Play will temporarily override the lock allowing Quick Play to be used and will immediately restore the lock when the left mouse button is released. 
 
 It is assumed that if the play region is locked that the user wants the play region to be locked, therefore Timeline Quick Play only acts in its "temporary" mode and selection dragging is disabled. To enable dragging the selection, the play region may be conveniently unlocked via the right-click menu.
+
+## The "killer" application - Creating a seamless loop:
+Assuming that the Audacity project includes audio that can be looped seamlessly (some audio, such as a "Chirp" cannot be looped seamlessly);
+1. Make an approximate selection of the audio to be looped.
+2. Select "Enable dragging selection" in the right click context menu.
+3. Shift + Left Click within the selection to loop play the selection.
+4. Shift + Left Click and drag the start/end of the selection as necessary to adjust the selection closer to "seamless" looping positions.
+5. If necessary, zoom in on the start / end positions to make adjustments to the play region and selection.
+* Note that if zooming in causes the selected region to extend beyond the visible track area, Audacity will, by default, cause the waveform to scroll. The scrolling behaviour can be disabled from the right click context menu.
+6. While zoomed in, use **Ctrl + [** and **Ctrl + ]** to view the start / end of the selection.
+7. If a long selection is being looped, playback may be stopped at any time by pressing the spacebar, then Quick Loop Playback may be restarted from a short way before the end of the selection with **Shift + Click** on the Timeline.  
+When the selection loops seamlessly, playback may be stopped (spacebar or Stop button) and the selection exported or trimmed as required (**CTRL + T** to trim to the selection).
