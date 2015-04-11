@@ -76,3 +76,6 @@ While Timelaine Quick Play is playing, the Quick Play region may be adjusted by 
 
 ### The "selection":
 By default, the selection (if one exists) is not affected. This default behaviour may be changed by selecting the "_**Enable dragging selection**_" right-click menu option. When dragging the selection is enabled, the Quick Play region will also create or adjust the selection. The selection persists after Quick Play has stopped.
+
+To revert to the default behaviour, select "_**Disable dragging selection**_" in the right-click menu.
+
