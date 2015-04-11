@@ -59,8 +59,14 @@ The concepts of "locking the play region" and "quick play" conflict (hence bug 9
 ## Using Timeline Quick Play
 Timeline Quick Play provides a quick and convenient means to initiate playback from any point within the current project.
 
+### Clicking on the Timeline:
 * **Left Click:** Play from the time position of the mouse pointer when clicked.
 * **Shift + Left Click:**
 * 1. **within a selected region:** Loop play the selected region, starting from the position of the mouse pointer.
 * 2. **not in a selected region;** Loop play the project, starting from the position of the mouse pointer.
+* **Right Click:** Opens the Timeline Quick Play menu.
+
+### Click and drag:
 * **Left Click and drag:** Creates a temporary play region. Playback begins when the left mouse button is released.
+* **Shift + Left Click and drag:** Creates a temporary play region. Playback begins when the left mouse button is released. Playback of the temporary play region repeats (loops) until the play region is changed or playback is stopped (for example by pressing the spacebar).
+* **CTRL + Left Click and drag:** This is similar to the "Cut Preview". A temporary "quick-play region" is created, though in this case playback starts a few seconds before the start of the region, then skips over the "quick-play region" and plays a few after the defines region. The duration of playback before / after the "quick-play region" is set in _**Edit > Preferences > Playback > Cut preview**_.
