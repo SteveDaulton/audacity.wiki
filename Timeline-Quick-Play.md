@@ -70,3 +70,9 @@ Timeline Quick Play provides a quick and convenient means to initiate playback f
 * **Left Click and drag:** Creates a temporary play region. Playback begins when the left mouse button is released.
 * **Shift + Left Click and drag:** Creates a temporary play region. Playback begins when the left mouse button is released. Playback of the temporary play region repeats (loops) until the play region is changed or playback is stopped (for example by pressing the spacebar).
 * **CTRL + Left Click and drag:** This is similar to the "Cut Preview". A temporary "quick-play region" is created, though in this case playback starts a few seconds before the start of the region, then skips over the "quick-play region" and plays a few after the defines region. The duration of playback before / after the "quick-play region" is set in _**Edit > Preferences > Playback > Cut preview**_.
+
+### Adjusting the Quick Play region:
+While Timelaine Quick Play is playing, the Quick Play region may be adjusted by clicking and dragging one or other end of the Quick Play region. Playback then restarts from the (new) start of the Quick Play region. If the Shift key is held down while adjusting the Quick Play region, loop-playback will restart from the (new) start of the Quick Play region.
+
+### The "selection":
+By default, the selection (if one exists) is not affected. This default behaviour may be changed by selecting the "_**Enable dragging selection**_" right-click menu option. When dragging the selection is enabled, the Quick Play region will also create or adjust the selection. The selection persists after Quick Play has stopped.
