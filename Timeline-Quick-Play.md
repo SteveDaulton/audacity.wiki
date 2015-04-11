@@ -59,4 +59,8 @@ The concepts of "locking the play region" and "quick play" conflict (hence bug 9
 ## Using Timeline Quick Play
 Timeline Quick Play provides a quick and convenient means to initiate playback from any point within the current project.
 
-***Left Click**
+* **Left Click:** Play from the time position of the mouse pointer when clicked.
+* **Shift + Left Click:**
+* 1. **within a selected region:** Loop play the selected region, starting from the position of the mouse pointer.
+* 2. **not in a selected region;** Loop play the project, starting from the position of the mouse pointer.
+* **Left Click and drag:** Creates a temporary play region. Playback begins when the left mouse button is released.
