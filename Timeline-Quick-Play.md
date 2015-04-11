@@ -55,3 +55,8 @@ This option is primarily aimed at users that are making loops, and addresses the
 
 #### Lock Play Region
 The concepts of "locking the play region" and "quick play" conflict (hence bug 912). The default behaviour provides a workable compromise in most situations, but in some situations it is necessary to be able to turn the play region lock on or off. In particular, the idea of dragging the selection along with the play region makes no logical sense when the play region is locked. "Play Region > Lock" and "Enable dragging selection" are therefore mutually exclusive.
+
+## Using Timeline Quick Play
+Timeline Quick Play provides a quick and convenient means to initiate playback from any point within the current project.
+
+***Left Click**
