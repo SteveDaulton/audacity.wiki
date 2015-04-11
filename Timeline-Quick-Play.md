@@ -1,5 +1,5 @@
 ## Introduction:
-''Quick Play'' is a long-standing feature of the Timeline Audacity (see: http://manual.audacityteam.org/o/man/timeline.html). While this simple feature provides a quick and simple way to play any part of a project (simply click on the Timeline at the point where you want playback to begin), it has developed a couple of bugs, and currently only provides a very basic "play from here" facility. The aim of this branch is to fix the bugs and to extend the functionality to give users a better and more feature rich experience.
+''Quick Play'' is a long-standing feature of the Audacity Timeline (see: http://manual.audacityteam.org/o/man/timeline.html). While this simple feature provides a quick and simple way to play any part of a project (simply click on the Timeline at the point where you want playback to begin), it has developed a couple of bugs, and currently only provides a very basic "play from here" facility. The aim of this branch is to fix the bugs and to extend the functionality to give users a better and more feature rich experience.
 
 ### Bugs
 *  Bug 802 - Recording is interrupted/halted by clicking in Timeline when one project window is open.
