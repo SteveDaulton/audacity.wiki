@@ -99,3 +99,5 @@ Assuming that the Audacity project includes audio that can be looped seamlessly 
 7. If a long selection is being looped, playback may be stopped at any time by pressing the spacebar, then Quick Loop Playback may be restarted from a short way before the end of the selection with **Shift + Click** on the Timeline.
 
 When the selection loops seamlessly, playback may be stopped (spacebar or Stop button) and the selection exported or trimmed as required (**CTRL + T** to trim to the selection).
+
+Seamless loops should normally be exported in a lossless format such as WAV. Note that seamless loops should NOT be exported in MP3 format because encoder/decoder overall delay is not defined, which means there is no official provision for gapless playback. If a compressed file format is required, try Ogg Vorbis (though understand that because Ogg Vorbis is a lossy format, the encoded audio is not exactly identical to the original audio. Ogg Viorbis loops will generally perform acceptably provided that the start / end of the loop are at [zero crossing points](http://en.wikipedia.org/wiki/Zero_crossing).
